@@ -1,0 +1,9 @@
+The aim of the assignment is to apply the complete data science 
+workflow from Exploratory Data Analysis (EDA) and Data Visualizaion
+to predictive modeling and forecasting, in order to extract meaningful insights
+and generate accurate future predictions. Students are expected to understand the 
+structure and behavior of the dataset, clean and preprocess the data, identify trends
+and patterns throught visualization techniques and develop suitable forecasting or predictive
+models relevant to the problem domain. The project should desmostrate the practical application 
+or statistical analysis, machine learning and forecasting methods while highlightig the students ability
+to interpret results and communicate data-driven conclusions effectively.
